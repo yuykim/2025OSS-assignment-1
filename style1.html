@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to  김유영’s Homepage (22100162)</title>
+
+    <style>
+        body {
+            font: 100% Lucida Sans, Verdana;
+            margin: 20px;
+            line-height: 26px;
+        }
+
+        #top, #sidebar, #bottom, .menuitem {
+            border-radius: 4px;
+            margin: 4px;
+        }
+
+        .wrapper {
+            position: relative;
+            overflow: auto;
+        }
+
+        #top {
+            background-color: #04AA6D;
+            color: #ffffff;
+            padding: 15px;
+        }
+
+        #menubar {
+            width: 200px;
+            float: left
+        }
+
+        #main {
+            padding: 10px;
+            margin: 0 210px;
+        }
+
+        #sidebar {
+            background-color: #32a4e7;
+            color: #ffffff;
+            padding: 10px;
+            width: 180px;
+            bottom: 0;
+            top: 0;
+            right: 0;
+            position: absolute;
+        }
+
+        #bottom {
+            border: 1px solid #d4d4d4;
+            background-color: #f1f1f1;
+            text-align: center;
+            padding: 10px;
+            font-size: 70%;
+            line-height: 14px;
+        }
+
+        #top h1, #top p, #menulist {
+            margin: 0;
+            padding: 0;
+        }
+
+        .menuitem {
+            background-color: #f1f1f1;
+            border: 1px solid #d4d4d4;
+            padding: 2px;
+        }
+
+        .menuitem_on {
+            background-color: #04AA6D;
+            border: 1px solid #d4d4d4;
+            color: #f1f1f1; 
+            font-weight: bold; 
+            padding: 2px;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="top">
+        <h1>Welcome to  김유영’s Homepage (22100162)</h1>
+        <p>Use the menu to select different Stylesheets</p>
+    </div>
+
+    <div class="wrapper">
+        <div id="menubar">
+            <ul id="menulist">
+                <li class="menuitem menuitem_on">Stylesheet 1</li>
+                <li class="menuitem">Stylesheet 2</li>
+                <li class="menuitem">Stylesheet 3</li>
+                <li class="menuitem">Stylesheet 4</li>
+                <li class="menuitem">No Stylesheet</li>
+            </ul>
+        </div>
+        
+        <div id="main">
+            <h1>Same Page Different Stylesheets</h1>
+    
+            This is a demonstration of how different stylesheets can change the layout of your HTML page. You can change the layout of this page by selecting different 
+            stylesheets in the menu, or by selecting one of the following links:
+            <br>
+            <a href="style1.html"> Stylesheet1</a>,
+            <a href="style1.html"> Stylesheet2</a>,
+            <a href="style3.html"> Stylesheet3</a>,
+            <a href="style1.html"> Stylesheet4</a>
+    
+            <h2>No Styles</h2>
+            This page uses DIV elements to group different sections of the HTML page. 
+            Click here to see how the page looks like with no stylesheet:
+            <br>
+            <a href="index.html"> No Stylesheet </a>
+        </div>
+        <div id="sidebar">
+            <h3>Side-Bar</h3>
+            Lorem ipsum dolor sit amet, consectetuer adipiscing elit, 
+            sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat.
+        </div>
+    </div>
+
+    <div id="bottom">
+        <br>
+        Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. 
+        Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat. 
+        Duis autem vel eum iriure dolor in hendrerit in vulputate velit esse molestie consequat, vel illum dolore eu feugiat nulla facilisis 
+        at vero eros et accumsan et iusto odio dignissim qui blandit praesent luptatum zzril delenit augue duis dolore te feugait nulla facilisi.
+    </div>
+    
+</body>
+</html>
